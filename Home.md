@@ -13,23 +13,23 @@ A user opens the app... [complete this thought]
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
-Firebase? to collect/save data.
-​
+No data, an email api to send the results.
+
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​I need a textfield for the doctors to enter questions into and buttons (yes/no) for patients to answer in.
+I will need a login/sign up page. Then I will need yes/no answer buttons and a single presented question. The last page will have a view allowing the patient to send the results to the email of choice.
 
 ## Controllers
 [What controllers will we need? What will they do?]
-I will need a controller that will have only the question change after being answered by the patient and record the data. I will also need a login page to 2 UIs, one for the doctor to input the questions and one for the patient to view the question and answer it.
+I will need a controller that will have only the question change after being answered by the patient. On the last page, the controller will need to include an api so that the patient can send the results. I will also need a login/sign up page controller.
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
-​I need 2 different UIs, one for the doctors to decide the questions and one for the patients to answer the already set questions.
+an api. other->unknown
 
 # Weekly Milestone
 Tasks (without timeline)-
-Create 2 planes- one for the doctor to input questions, one for the patient to input answers. The answer data then needs to be saved and sent to a database/to the doctor's account. The UI should be simple and straightforward, one green yes and one red no answer. It's based on the Happy or Not Finnish company but aimed specifically at the med field. It is a simplistic design to measure patient wellness.
+Create an app where the patient is presented a single question at a time with 2 answers, yes and no. The last page needs to provide a way gather the results and send them to an email address. The UI should be simple and straightforward, one yes and one no answer. The login/sign up page is wanted but not necessary to the design of the program. Also wanted is a timer on each page of questions. It will help keep the patient moving through the questions and allow them to go with their gut feeling instead of debating answers. Answers cannot be changed or reviewed. It's loosely based on the Happy or Not Finnish company but aimed specifically at the med field. It is a simplistic design to measure patient wellness.
 
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
