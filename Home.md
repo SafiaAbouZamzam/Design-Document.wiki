@@ -14,10 +14,12 @@ A user opens the app... [complete this thought]
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
 No data, an email api to send the results.
+results model for questions and answers
 
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
-I will need a login/sign up page. Then I will need yes/no answer buttons and a single presented question. The last page will have a view allowing the patient to send the results to the email of choice.
+I will need yes/no answer buttons and a single presented question. The last page will have a view allowing the patient to send the results to the email of choice.
+
 
 ## Controllers
 [What controllers will we need? What will they do?]
